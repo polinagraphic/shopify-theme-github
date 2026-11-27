@@ -823,7 +823,7 @@
                 "slide_rounding": "6",
                 "slide_spacing": 16,
                 "padding_top": 20,
-                "pagination": "below",
+                "pagination": "none",
                 "alignment": "center",
                 "click_action": "fullscreen",
                 "float_location": "bottom_right",
