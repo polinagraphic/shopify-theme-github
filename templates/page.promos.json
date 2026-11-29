@@ -455,6 +455,7 @@
             "group_R6UMGk": {
               "type": "group",
               "name": "t:names.group",
+              "disabled": true,
               "settings": {
                 "c_class": "",
                 "link": "",
@@ -547,7 +548,7 @@
                 "style_class": "button",
                 "width": "fit-content",
                 "custom_width": 100,
-                "width_mobile": "fit-content",
+                "width_mobile": "custom",
                 "custom_width_mobile": 100
               },
               "blocks": {}
@@ -563,22 +564,21 @@
             "button_DaNcCN"
           ]
         },
-        "image_8pMkeW": {
-          "type": "image",
+        "video_tcmbMN": {
+          "type": "video",
+          "name": "t:names.video",
           "settings": {
-            "swipe_blocks": false,
-            "image": "shopify://shop_images/Story_01_925bcd19-1aea-4796-8d46-83efe0240ec7.png",
-            "link": "",
-            "image_ratio": "square",
-            "width": "fill",
+            "source": "uploaded",
+            "video_autoplay": false,
+            "video_loop": true,
+            "alt": "",
             "custom_width": 100,
-            "width_mobile": "fill",
             "custom_width_mobile": 100,
-            "height": "fit",
+            "aspect_ratio": "auto",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
-            "border_radius": 10,
+            "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
@@ -589,7 +589,7 @@
       },
       "block_order": [
         "group_AFFeVA",
-        "image_8pMkeW"
+        "video_tcmbMN"
       ],
       "name": "t:names.image_with_text",
       "settings": {
