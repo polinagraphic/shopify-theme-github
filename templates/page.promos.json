@@ -538,14 +538,14 @@
                 "text_jcaXUw"
               ]
             },
-            "button_DaNcCN": {
+            "button_TAGYyf": {
               "type": "button",
               "name": "t:names.button",
               "settings": {
                 "label": "SHOP NOW & SAVE UP TO 45%",
-                "link": "https://www.youtube.com/watch?v=PY0xILiWQ8Y&list=PLx_PzzFILR_LdwNlRmtkH5MVYF9_H6ldk",
+                "link": "shopify://products/draw-with-light-set",
                 "open_in_new_tab": false,
-                "style_class": "button",
+                "style_class": "button-secondary",
                 "width": "fit-content",
                 "custom_width": 100,
                 "width_mobile": "custom",
@@ -561,7 +561,7 @@
             "group_8t7nDj",
             "group_biJw9i",
             "group_R6UMGk",
-            "button_DaNcCN"
+            "button_TAGYyf"
           ]
         },
         "video_tcmbMN": {
@@ -569,6 +569,7 @@
           "name": "t:names.video",
           "settings": {
             "source": "uploaded",
+            "video_url": "",
             "video_autoplay": false,
             "video_loop": true,
             "alt": "",
@@ -765,12 +766,93 @@
           "block_order": [
             "group_nJcJTf"
           ]
+        }
+      },
+      "block_order": [
+        "group_Bbhpbz"
+      ],
+      "custom_css": [
+        "@media (max-width: 768px) {.spacing-style.layout-panel-flex.layout-panel-flex--row.section-content-wrapper.mobile-column {flex-direction: column-reverse; }}"
+      ],
+      "name": "t:names.image_with_text",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image": "shopify://shop_images/Gradient-1_0f522fb5-3efe-455e-85f2-f3d65207f5d3.jpg",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 20,
+        "padding-block-end": 20
+      }
+    },
+    "section_fbThBm": {
+      "type": "section",
+      "blocks": {
+        "group_KPMpcU": {
+          "type": "group",
+          "settings": {
+            "c_class": "",
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
         },
-        "text_YQwFT4": {
+        "text_PKdrY8": {
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<h2><strong>3 REASONS WHY GLOW HEROES IS MORE THAN JUST A TOY</strong></h2>",
+            "text": "<h3><strong>3 REASONS WHY GLOW HEROES IS MORE THAN JUST A TOY</strong></h3>",
             "width": "fit-content",
             "max_width": "narrow",
             "alignment": "left",
@@ -791,11 +873,37 @@
             "padding-inline-end": 0
           },
           "blocks": {}
+        },
+        "text_JXjHcB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From screen-free entertainment to essential childhood development, discover how a little glow can make a big difference.</p><p></p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
         }
       },
       "block_order": [
-        "group_Bbhpbz",
-        "text_YQwFT4"
+        "group_KPMpcU",
+        "text_PKdrY8",
+        "text_JXjHcB"
       ],
       "custom_css": [
         "@media (max-width: 768px) {.spacing-style.layout-panel-flex.layout-panel-flex--row.section-content-wrapper.mobile-column {flex-direction: column-reverse; }}"
@@ -813,8 +921,8 @@
         "section_width": "page-width",
         "section_height": "",
         "section_height_custom": 50,
-        "color_scheme": "scheme-2",
-        "background_media": "image",
+        "color_scheme": "scheme-4",
+        "background_media": "none",
         "video_position": "cover",
         "background_image": "shopify://shop_images/Gradient-1_0f522fb5-3efe-455e-85f2-f3d65207f5d3.jpg",
         "background_image_position": "cover",
@@ -1285,6 +1393,7 @@
     "main",
     "section_jDyM9T",
     "section_mEigkd",
+    "section_fbThBm",
     "section_fnz6Wx",
     "hero_jy3hWR"
   ]
