@@ -1497,7 +1497,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<h3><strong>3 REASONS WHY GLOW HEROES IS MORE THAN JUST A TOY</strong></h3>",
+            "text": "<h3>Customer Reviews</h3>",
             "width": "fit-content",
             "max_width": "narrow",
             "alignment": "left",
