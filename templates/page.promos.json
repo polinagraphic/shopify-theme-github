@@ -3745,9 +3745,9 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h2>glow heroes</h2>",
+                "text": "<h2>A BETTER WAY TO PLAY</h2>",
                 "width": "fit-content",
-                "max_width": "normal",
+                "max_width": "narrow",
                 "alignment": "left",
                 "type_preset": "h3",
                 "font": "var(--font-body--family)",
@@ -3770,9 +3770,9 @@
             "text_VhcKCR": {
               "type": "text",
               "settings": {
-                "text": "<p>Save up to 45% + FREE Magic Pens with select bundles!</p>",
+                "text": "<p>Discover a new way to play that sparks imagination, encourages creativity, and makes bedtime more magical.</p>",
                 "width": "100%",
-                "max_width": "none",
+                "max_width": "narrow",
                 "alignment": "center",
                 "type_preset": "rte",
                 "font": "var(--font-body--family)",
@@ -3791,469 +3791,11 @@
                 "padding-inline-end": 0
               },
               "blocks": {}
-            },
-            "button_wnAjcV": {
-              "type": "button",
-              "name": "t:names.button",
-              "settings": {
-                "label": "SHOP NOW & SAVE BIG",
-                "link": "shopify://products/draw-with-light-set",
-                "open_in_new_tab": false,
-                "style_class": "button-secondary",
-                "width": "fit-content",
-                "custom_width": 100,
-                "width_mobile": "custom",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            },
-            "group_w73EAj": {
-              "type": "group",
-              "name": "Main group",
-              "settings": {
-                "c_class": "",
-                "link": "",
-                "open_in_new_tab": false,
-                "content_direction": "row",
-                "vertical_on_mobile": false,
-                "horizontal_alignment": "center",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 0,
-                "width": "custom",
-                "custom_width": 50,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image": "shopify://shop_images/Gradient_7_9ed457b0-6ce3-4eb2-8844-63f30e1659d7.jpg",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "placeholder": "",
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "group_R9Vr7L": {
-                  "type": "group",
-                  "name": "t:names.group",
-                  "settings": {
-                    "c_class": "",
-                    "link": "",
-                    "open_in_new_tab": false,
-                    "content_direction": "row",
-                    "vertical_on_mobile": false,
-                    "horizontal_alignment": "flex-start",
-                    "vertical_alignment": "center",
-                    "align_baseline": false,
-                    "horizontal_alignment_flex_direction_column": "flex-start",
-                    "vertical_alignment_flex_direction_column": "center",
-                    "gap": 6,
-                    "width": "fill",
-                    "custom_width": 100,
-                    "width_mobile": "fit-content",
-                    "custom_width_mobile": 100,
-                    "height": "fit",
-                    "custom_height": 100,
-                    "inherit_color_scheme": true,
-                    "color_scheme": "",
-                    "background_media": "image",
-                    "video_position": "cover",
-                    "background_image": "shopify://shop_images/Gradient_7_9ed457b0-6ce3-4eb2-8844-63f30e1659d7.jpg",
-                    "background_image_position": "cover",
-                    "border": "none",
-                    "border_width": 1,
-                    "border_opacity": 100,
-                    "border_radius": 0,
-                    "placeholder": "",
-                    "toggle_overlay": false,
-                    "overlay_color": "#00000026",
-                    "overlay_style": "solid",
-                    "gradient_direction": "to top",
-                    "padding-block-start": 20,
-                    "padding-block-end": 20,
-                    "padding-inline-start": 20,
-                    "padding-inline-end": 20
-                  },
-                  "blocks": {
-                    "icon_DVrTp9": {
-                      "type": "icon",
-                      "name": "t:names.icon",
-                      "settings": {
-                        "icon": "check_box",
-                        "image_upload": "shopify://shop_images/Checkmark.png",
-                        "width": 18,
-                        "link": "",
-                        "open_in_new_tab": false
-                      },
-                      "blocks": {}
-                    },
-                    "text_BEawCr": {
-                      "type": "text",
-                      "name": "t:names.text",
-                      "settings": {
-                        "text": "<p>Reusable & mess-free</p>",
-                        "width": "100%",
-                        "max_width": "normal",
-                        "alignment": "left",
-                        "type_preset": "custom",
-                        "font": "var(--font-body--family)",
-                        "font_size": "0.875rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "pretty",
-                        "color": "var(--color-foreground)",
-                        "background": false,
-                        "background_color": "#00000026",
-                        "corner_radius": 0,
-                        "padding-block-start": 0,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "icon_DVrTp9",
-                    "text_BEawCr"
-                  ]
-                },
-                "group_AtkAPk": {
-                  "type": "group",
-                  "name": "t:names.group",
-                  "settings": {
-                    "c_class": "",
-                    "link": "",
-                    "open_in_new_tab": false,
-                    "content_direction": "row",
-                    "vertical_on_mobile": false,
-                    "horizontal_alignment": "flex-start",
-                    "vertical_alignment": "center",
-                    "align_baseline": false,
-                    "horizontal_alignment_flex_direction_column": "flex-start",
-                    "vertical_alignment_flex_direction_column": "center",
-                    "gap": 6,
-                    "width": "fill",
-                    "custom_width": 100,
-                    "width_mobile": "fit-content",
-                    "custom_width_mobile": 100,
-                    "height": "fit",
-                    "custom_height": 100,
-                    "inherit_color_scheme": true,
-                    "color_scheme": "",
-                    "background_media": "image",
-                    "video_position": "cover",
-                    "background_image": "shopify://shop_images/Gradient_9.jpg",
-                    "background_image_position": "cover",
-                    "border": "none",
-                    "border_width": 1,
-                    "border_opacity": 100,
-                    "border_radius": 0,
-                    "placeholder": "",
-                    "toggle_overlay": false,
-                    "overlay_color": "#00000026",
-                    "overlay_style": "solid",
-                    "gradient_direction": "to top",
-                    "padding-block-start": 20,
-                    "padding-block-end": 20,
-                    "padding-inline-start": 20,
-                    "padding-inline-end": 20
-                  },
-                  "blocks": {
-                    "icon_RYmWRy": {
-                      "type": "icon",
-                      "name": "t:names.icon",
-                      "settings": {
-                        "icon": "check_box",
-                        "image_upload": "shopify://shop_images/Checkmark.png",
-                        "width": 18,
-                        "link": "",
-                        "open_in_new_tab": false
-                      },
-                      "blocks": {}
-                    },
-                    "text_C7j87y": {
-                      "type": "text",
-                      "name": "t:names.text",
-                      "settings": {
-                        "text": "<p>Messy (ink, paint, or markers)</p>",
-                        "width": "100%",
-                        "max_width": "normal",
-                        "alignment": "left",
-                        "type_preset": "custom",
-                        "font": "var(--font-body--family)",
-                        "font_size": "0.875rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "pretty",
-                        "color": "var(--color-foreground)",
-                        "background": false,
-                        "background_color": "#00000026",
-                        "corner_radius": 0,
-                        "padding-block-start": 0,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "icon_RYmWRy",
-                    "text_C7j87y"
-                  ]
-                }
-              },
-              "block_order": [
-                "group_R9Vr7L",
-                "group_AtkAPk"
-              ]
-            },
-            "group_i4B7aW": {
-              "type": "group",
-              "name": "Main group",
-              "settings": {
-                "c_class": "",
-                "link": "",
-                "open_in_new_tab": false,
-                "content_direction": "row",
-                "vertical_on_mobile": false,
-                "horizontal_alignment": "center",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 0,
-                "width": "custom",
-                "custom_width": 50,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image": "shopify://shop_images/Gradient_7_9ed457b0-6ce3-4eb2-8844-63f30e1659d7.jpg",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "placeholder": "",
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "group_RbkUxR": {
-                  "type": "group",
-                  "name": "t:names.group",
-                  "settings": {
-                    "c_class": "",
-                    "link": "",
-                    "open_in_new_tab": false,
-                    "content_direction": "row",
-                    "vertical_on_mobile": false,
-                    "horizontal_alignment": "flex-start",
-                    "vertical_alignment": "center",
-                    "align_baseline": false,
-                    "horizontal_alignment_flex_direction_column": "flex-start",
-                    "vertical_alignment_flex_direction_column": "center",
-                    "gap": 6,
-                    "width": "fill",
-                    "custom_width": 100,
-                    "width_mobile": "fit-content",
-                    "custom_width_mobile": 100,
-                    "height": "fit",
-                    "custom_height": 100,
-                    "inherit_color_scheme": true,
-                    "color_scheme": "",
-                    "background_media": "image",
-                    "video_position": "cover",
-                    "background_image": "shopify://shop_images/Gradient_7_9ed457b0-6ce3-4eb2-8844-63f30e1659d7.jpg",
-                    "background_image_position": "cover",
-                    "border": "none",
-                    "border_width": 1,
-                    "border_opacity": 100,
-                    "border_radius": 0,
-                    "placeholder": "",
-                    "toggle_overlay": false,
-                    "overlay_color": "#00000026",
-                    "overlay_style": "solid",
-                    "gradient_direction": "to top",
-                    "padding-block-start": 20,
-                    "padding-block-end": 20,
-                    "padding-inline-start": 20,
-                    "padding-inline-end": 20
-                  },
-                  "blocks": {
-                    "icon_DyUC9R": {
-                      "type": "icon",
-                      "name": "t:names.icon",
-                      "settings": {
-                        "icon": "check_box",
-                        "image_upload": "shopify://shop_images/Checkmark.png",
-                        "width": 18,
-                        "link": "",
-                        "open_in_new_tab": false
-                      },
-                      "blocks": {}
-                    },
-                    "text_brgDVW": {
-                      "type": "text",
-                      "name": "t:names.text",
-                      "settings": {
-                        "text": "<p>Reusable & mess-free</p>",
-                        "width": "100%",
-                        "max_width": "normal",
-                        "alignment": "left",
-                        "type_preset": "custom",
-                        "font": "var(--font-body--family)",
-                        "font_size": "0.875rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "pretty",
-                        "color": "var(--color-foreground)",
-                        "background": false,
-                        "background_color": "#00000026",
-                        "corner_radius": 0,
-                        "padding-block-start": 0,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "icon_DyUC9R",
-                    "text_brgDVW"
-                  ]
-                },
-                "group_Taex6m": {
-                  "type": "group",
-                  "name": "t:names.group",
-                  "settings": {
-                    "c_class": "",
-                    "link": "",
-                    "open_in_new_tab": false,
-                    "content_direction": "row",
-                    "vertical_on_mobile": false,
-                    "horizontal_alignment": "flex-start",
-                    "vertical_alignment": "center",
-                    "align_baseline": false,
-                    "horizontal_alignment_flex_direction_column": "flex-start",
-                    "vertical_alignment_flex_direction_column": "center",
-                    "gap": 6,
-                    "width": "fill",
-                    "custom_width": 100,
-                    "width_mobile": "fit-content",
-                    "custom_width_mobile": 100,
-                    "height": "fit",
-                    "custom_height": 100,
-                    "inherit_color_scheme": true,
-                    "color_scheme": "",
-                    "background_media": "image",
-                    "video_position": "cover",
-                    "background_image": "shopify://shop_images/Gradient_9.jpg",
-                    "background_image_position": "cover",
-                    "border": "none",
-                    "border_width": 1,
-                    "border_opacity": 100,
-                    "border_radius": 0,
-                    "placeholder": "",
-                    "toggle_overlay": false,
-                    "overlay_color": "#00000026",
-                    "overlay_style": "solid",
-                    "gradient_direction": "to top",
-                    "padding-block-start": 20,
-                    "padding-block-end": 20,
-                    "padding-inline-start": 20,
-                    "padding-inline-end": 20
-                  },
-                  "blocks": {
-                    "icon_44i8TL": {
-                      "type": "icon",
-                      "name": "t:names.icon",
-                      "settings": {
-                        "icon": "check_box",
-                        "image_upload": "shopify://shop_images/Checkmark.png",
-                        "width": 18,
-                        "link": "",
-                        "open_in_new_tab": false
-                      },
-                      "blocks": {}
-                    },
-                    "text_D3QN6q": {
-                      "type": "text",
-                      "name": "t:names.text",
-                      "settings": {
-                        "text": "<p>Messy (ink, paint, or markers)</p>",
-                        "width": "100%",
-                        "max_width": "normal",
-                        "alignment": "left",
-                        "type_preset": "custom",
-                        "font": "var(--font-body--family)",
-                        "font_size": "0.875rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "pretty",
-                        "color": "var(--color-foreground)",
-                        "background": false,
-                        "background_color": "#00000026",
-                        "corner_radius": 0,
-                        "padding-block-start": 0,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "icon_44i8TL",
-                    "text_D3QN6q"
-                  ]
-                }
-              },
-              "block_order": [
-                "group_RbkUxR",
-                "group_Taex6m"
-              ]
             }
           },
           "block_order": [
             "text_KTJ9aR",
-            "text_VhcKCR",
-            "button_wnAjcV",
-            "group_w73EAj",
-            "group_i4B7aW"
+            "text_VhcKCR"
           ]
         }
       },
@@ -4287,7 +3829,7 @@
         "overlay_style": "solid",
         "gradient_direction": "to top",
         "padding-block-start": 40,
-        "padding-block-end": 40
+        "padding-block-end": 0
       }
     },
     "section_6iqr3T": {
@@ -4333,6 +3875,200 @@
             "padding-inline-end": 0
           },
           "blocks": {
+            "group_7qEUWD": {
+              "type": "group",
+              "name": "Main group",
+              "settings": {
+                "c_class": "",
+                "link": "",
+                "open_in_new_tab": false,
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 4,
+                "width": "custom",
+                "custom_width": 50,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image": "shopify://shop_images/Gradient_7_9ed457b0-6ce3-4eb2-8844-63f30e1659d7.jpg",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "placeholder": "",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "group_RdmEz8": {
+                  "type": "group",
+                  "name": "t:names.group",
+                  "settings": {
+                    "c_class": "",
+                    "link": "",
+                    "open_in_new_tab": false,
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "align_baseline": false,
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "center",
+                    "gap": 6,
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fit-content",
+                    "custom_width_mobile": 100,
+                    "height": "fill",
+                    "custom_height": 100,
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "background_media": "image",
+                    "video_position": "cover",
+                    "background_image": "shopify://shop_images/Gradient_9.jpg",
+                    "background_image_position": "cover",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "placeholder": "",
+                    "toggle_overlay": false,
+                    "overlay_color": "#00000026",
+                    "overlay_style": "solid",
+                    "gradient_direction": "to top",
+                    "padding-block-start": 20,
+                    "padding-block-end": 20,
+                    "padding-inline-start": 8,
+                    "padding-inline-end": 8
+                  },
+                  "blocks": {
+                    "text_QYnqCX": {
+                      "type": "text",
+                      "name": "t:names.text",
+                      "settings": {
+                        "text": "<p><strong>Glow Heroes</strong></p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "center",
+                        "type_preset": "custom",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "var(--color-foreground)",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_QYnqCX"
+                  ]
+                },
+                "group_UnDP4w": {
+                  "type": "group",
+                  "name": "t:names.group",
+                  "settings": {
+                    "c_class": "",
+                    "link": "",
+                    "open_in_new_tab": false,
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "align_baseline": false,
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "center",
+                    "gap": 6,
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fit-content",
+                    "custom_width_mobile": 100,
+                    "height": "fill",
+                    "custom_height": 100,
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "background_media": "image",
+                    "video_position": "cover",
+                    "background_image": "shopify://shop_images/Gradient_10.jpg",
+                    "background_image_position": "cover",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "placeholder": "",
+                    "toggle_overlay": false,
+                    "overlay_color": "#00000026",
+                    "overlay_style": "solid",
+                    "gradient_direction": "to top",
+                    "padding-block-start": 20,
+                    "padding-block-end": 20,
+                    "padding-inline-start": 8,
+                    "padding-inline-end": 8
+                  },
+                  "blocks": {
+                    "text_8kEBhB": {
+                      "type": "text",
+                      "name": "t:names.text",
+                      "settings": {
+                        "text": "<p><strong>Digital Play</strong></p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "center",
+                        "type_preset": "custom",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "var(--color-foreground)",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_8kEBhB"
+                  ]
+                }
+              },
+              "block_order": [
+                "group_RdmEz8",
+                "group_UnDP4w"
+              ]
+            },
             "group_QX6a46": {
               "type": "group",
               "name": "Main group",
@@ -4493,7 +4229,7 @@
                       "name": "t:names.image",
                       "settings": {
                         "swipe_blocks": false,
-                        "image": "shopify://shop_images/179f8c93-96b0-42f7-ac36-c82d91593a75.webp",
+                        "image": "shopify://shop_images/Frame_1948755883.jpg",
                         "link": "",
                         "image_ratio": "adapt",
                         "width": "fill",
@@ -4523,7 +4259,7 @@
                 "group_JGEMWw"
               ]
             },
-            "group_7qEUWD": {
+            "group_qccrY7": {
               "type": "group",
               "name": "Main group",
               "settings": {
@@ -4565,7 +4301,7 @@
                 "padding-inline-end": 0
               },
               "blocks": {
-                "group_DHr76h": {
+                "group_LgGKRT": {
                   "type": "group",
                   "name": "t:names.group",
                   "settings": {
@@ -4590,7 +4326,7 @@
                     "color_scheme": "",
                     "background_media": "image",
                     "video_position": "cover",
-                    "background_image": "shopify://shop_images/Gradient_7_9ed457b0-6ce3-4eb2-8844-63f30e1659d7.jpg",
+                    "background_image": "shopify://shop_images/Gradient_9.jpg",
                     "background_image_position": "cover",
                     "border": "none",
                     "border_width": 1,
@@ -4607,7 +4343,7 @@
                     "padding-inline-end": 8
                   },
                   "blocks": {
-                    "icon_GwPReJ": {
+                    "icon_rknB8m": {
                       "type": "icon",
                       "name": "t:names.icon",
                       "settings": {
@@ -4619,7 +4355,7 @@
                       },
                       "blocks": {}
                     },
-                    "text_LxhW6m": {
+                    "text_Xd6KcY": {
                       "type": "text",
                       "name": "t:names.text",
                       "settings": {
@@ -4647,11 +4383,11 @@
                     }
                   },
                   "block_order": [
-                    "icon_GwPReJ",
-                    "text_LxhW6m"
+                    "icon_rknB8m",
+                    "text_Xd6KcY"
                   ]
                 },
-                "group_RdmEz8": {
+                "group_fQgpEx": {
                   "type": "group",
                   "name": "t:names.group",
                   "settings": {
@@ -4693,7 +4429,7 @@
                     "padding-inline-end": 8
                   },
                   "blocks": {
-                    "icon_YMYQ9E": {
+                    "icon_CqeUji": {
                       "type": "icon",
                       "name": "t:names.icon",
                       "settings": {
@@ -4705,7 +4441,7 @@
                       },
                       "blocks": {}
                     },
-                    "text_QYnqCX": {
+                    "text_GHGXBW": {
                       "type": "text",
                       "name": "t:names.text",
                       "settings": {
@@ -4733,14 +4469,14 @@
                     }
                   },
                   "block_order": [
-                    "icon_YMYQ9E",
-                    "text_QYnqCX"
+                    "icon_CqeUji",
+                    "text_GHGXBW"
                   ]
                 }
               },
               "block_order": [
-                "group_DHr76h",
-                "group_RdmEz8"
+                "group_LgGKRT",
+                "group_fQgpEx"
               ]
             },
             "group_qX4ty7": {
@@ -4810,7 +4546,7 @@
                     "color_scheme": "",
                     "background_media": "image",
                     "video_position": "cover",
-                    "background_image": "shopify://shop_images/Gradient_7_9ed457b0-6ce3-4eb2-8844-63f30e1659d7.jpg",
+                    "background_image": "shopify://shop_images/Gradient_9.jpg",
                     "background_image_position": "cover",
                     "border": "none",
                     "border_width": 1,
@@ -5030,7 +4766,7 @@
                     "color_scheme": "",
                     "background_media": "image",
                     "video_position": "cover",
-                    "background_image": "shopify://shop_images/Gradient_7_9ed457b0-6ce3-4eb2-8844-63f30e1659d7.jpg",
+                    "background_image": "shopify://shop_images/Gradient_9.jpg",
                     "background_image_position": "cover",
                     "border": "none",
                     "border_width": 1,
@@ -5250,7 +4986,7 @@
                     "color_scheme": "",
                     "background_media": "image",
                     "video_position": "cover",
-                    "background_image": "shopify://shop_images/Gradient_7_9ed457b0-6ce3-4eb2-8844-63f30e1659d7.jpg",
+                    "background_image": "shopify://shop_images/Gradient_9.jpg",
                     "background_image_position": "cover",
                     "border": "none",
                     "border_width": 1,
@@ -5405,8 +5141,9 @@
             }
           },
           "block_order": [
-            "group_QX6a46",
             "group_7qEUWD",
+            "group_QX6a46",
+            "group_qccrY7",
             "group_qX4ty7",
             "group_qgGz3f",
             "group_HCLxGy"
@@ -5445,6 +5182,189 @@
         "padding-block-start": 40,
         "padding-block-end": 40
       }
+    },
+    "section_9q6kWM": {
+      "type": "section",
+      "blocks": {
+        "button_AVQVjk": {
+          "type": "button",
+          "name": "t:names.button",
+          "settings": {
+            "label": "SHOP NOW & SAVE BIG",
+            "link": "shopify://products/draw-with-light-set",
+            "open_in_new_tab": false,
+            "style_class": "button-secondary",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "custom",
+            "custom_width_mobile": 100
+          },
+          "blocks": {}
+        },
+        "group_pziwdC": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "c_class": "",
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 6,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "group_k9peni": {
+              "type": "group",
+              "name": "t:names.group",
+              "settings": {
+                "c_class": "",
+                "link": "",
+                "open_in_new_tab": false,
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 6,
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "placeholder": "",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "icon_i3iGCR": {
+                  "type": "icon",
+                  "name": "t:names.icon",
+                  "settings": {
+                    "icon": "check_box",
+                    "image_upload": "shopify://shop_images/Checkmark.png",
+                    "width": 18,
+                    "link": "",
+                    "open_in_new_tab": false
+                  },
+                  "blocks": {}
+                },
+                "text_jd46XB": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p><strong>FREE U.S. SHIPPING ON ALL ORDERS</strong></p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-body--family)",
+                    "font_size": "0.875rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "icon_i3iGCR",
+                "text_jd46XB"
+              ]
+            }
+          },
+          "block_order": [
+            "group_k9peni"
+          ]
+        }
+      },
+      "block_order": [
+        "button_AVQVjk",
+        "group_pziwdC"
+      ],
+      "name": "t:names.icons_with_text",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 80
+      }
     }
   },
   "order": [
@@ -5458,6 +5378,7 @@
     "section_nYMeay",
     "section_aK8Cg6",
     "section_aBVQMK",
-    "section_6iqr3T"
+    "section_6iqr3T",
+    "section_9q6kWM"
   ]
 }
