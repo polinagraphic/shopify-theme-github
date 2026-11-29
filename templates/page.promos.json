@@ -4610,8 +4610,8 @@
                       "name": "t:names.icon",
                       "settings": {
                         "icon": "check_box",
-                        "image_upload": "shopify://shop_images/Checkmark.png",
-                        "width": 18,
+                        "image_upload": "shopify://shop_images/sparkles.svg",
+                        "width": 32,
                         "link": "",
                         "open_in_new_tab": false
                       },
@@ -4696,8 +4696,8 @@
                       "name": "t:names.icon",
                       "settings": {
                         "icon": "check_box",
-                        "image_upload": "shopify://shop_images/Checkmark.png",
-                        "width": 18,
+                        "image_upload": "shopify://shop_images/eye-off.svg",
+                        "width": 32,
                         "link": "",
                         "open_in_new_tab": false
                       },
