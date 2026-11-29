@@ -95,36 +95,108 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "text_Wi6DAf": {
-              "type": "text",
+            "group_Trx4gB": {
+              "type": "group",
+              "name": "For Desktop",
               "settings": {
-                "text": "<p><strong>1998</strong></p>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
+                "c_class": "show_on_desktop",
+                "link": "",
+                "open_in_new_tab": false,
+                "content_direction": "row",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "width": "fill",
+                "custom_width": 50,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fill",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "placeholder": "",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
-              "blocks": {}
+              "blocks": {
+                "text_XhqEj9": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h4>★★★★★</h4>",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_FmAkkf": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>LOVED BY KIDS. APPROVED BY PARENTS.</p>",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_XhqEj9",
+                "text_FmAkkf"
+              ]
             },
             "text_7rh9UH": {
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h2>My Favorite Tale</h2>",
+                "text": "<h2>SAVE UP TO 45% + FREE gifts</h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -149,7 +221,7 @@
             "text_rTwKYC": {
               "type": "text",
               "settings": {
-                "text": "<p>When I was little, I was terrified of the dark. Every night, my mom tried to comfort me with stories and bedtime reading. But no matter how hard I tried, I couldn’t focus — the stories didn’t capture me.<br/><br/>What did capture me was her art. My mom had graduated from art school, and she loved to draw. One evening, instead of opening a book, she began to sketch while telling me a story she had invented — about a pink gnome and a blue gnome wandering through a magical forest.<br/><br/>They were brave, funny, and a little clumsy, but they always helped each other, met unusual characters, and created whole new worlds together.</p>",
+                "text": "<p>Give the gift of magic this Christmas. Turn off the lights and watch their imagination glow with a reusable, screen-free drawing experience for kids ages 3+.</p>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -173,7 +245,7 @@
             }
           },
           "block_order": [
-            "text_Wi6DAf",
+            "group_Trx4gB",
             "text_7rh9UH",
             "text_rTwKYC"
           ]
