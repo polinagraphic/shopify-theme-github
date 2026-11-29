@@ -921,7 +921,7 @@
         "section_width": "page-width",
         "section_height": "",
         "section_height_custom": 50,
-        "color_scheme": "scheme-4",
+        "color_scheme": "scheme-1",
         "background_media": "none",
         "video_position": "cover",
         "background_image": "shopify://shop_images/Gradient-1_0f522fb5-3efe-455e-85f2-f3d65207f5d3.jpg",
@@ -1105,7 +1105,7 @@
         "section_width": "page-width",
         "section_height": "",
         "section_height_custom": 50,
-        "color_scheme": "scheme-4",
+        "color_scheme": "scheme-1",
         "background_media": "none",
         "video_position": "cover",
         "background_image": "shopify://shop_images/Gradient-1_0f522fb5-3efe-455e-85f2-f3d65207f5d3.jpg",
@@ -1289,7 +1289,7 @@
         "section_width": "page-width",
         "section_height": "",
         "section_height_custom": 50,
-        "color_scheme": "scheme-4",
+        "color_scheme": "scheme-1",
         "background_media": "none",
         "video_position": "cover",
         "background_image": "shopify://shop_images/Gradient-1_0f522fb5-3efe-455e-85f2-f3d65207f5d3.jpg",
@@ -1473,7 +1473,7 @@
         "section_width": "page-width",
         "section_height": "",
         "section_height_custom": 50,
-        "color_scheme": "scheme-4",
+        "color_scheme": "scheme-1",
         "background_media": "none",
         "video_position": "cover",
         "background_image": "shopify://shop_images/Gradient-1_0f522fb5-3efe-455e-85f2-f3d65207f5d3.jpg",
@@ -1881,7 +1881,7 @@
                   "name": "t:names.icon",
                   "settings": {
                     "icon": "star",
-                    "image_upload": "shopify://shop_images/0869a2f9-6752-4336-851b-16fa88cd6377.webp",
+                    "image_upload": "shopify://shop_images/ecfd1c5d-9152-47c5-b77e-74fa7b2f7339.webp",
                     "width": 32,
                     "link": "",
                     "open_in_new_tab": false
@@ -2194,7 +2194,7 @@
                   "name": "t:names.icon",
                   "settings": {
                     "icon": "star",
-                    "image_upload": "shopify://shop_images/6f5b0521-6e3d-4870-ac4a-0652b4ec5404.webp",
+                    "image_upload": "shopify://shop_images/1c2785c3-b392-481b-921a-7c7cd337ce84.webp",
                     "width": 32,
                     "link": "",
                     "open_in_new_tab": false
