@@ -624,29 +624,6 @@
     "section_mEigkd": {
       "type": "section",
       "blocks": {
-        "image_RmdEnU": {
-          "type": "image",
-          "settings": {
-            "swipe_blocks": false,
-            "image": "shopify://shop_images/Story_02_6b2e32ef-f907-4419-adde-4495f9eea014.png",
-            "link": "",
-            "image_ratio": "square",
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 10,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
         "group_Bbhpbz": {
           "type": "group",
           "settings": {
@@ -687,7 +664,326 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "text_My6R3V": {
+            "group_nJcJTf": {
+              "type": "group",
+              "name": "Icons Text",
+              "settings": {
+                "c_class": "",
+                "link": "",
+                "open_in_new_tab": false,
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 16,
+                "width": "custom",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "placeholder": "",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "icon_VQErj7": {
+                  "type": "icon",
+                  "name": "t:names.icon",
+                  "settings": {
+                    "icon": "arrow",
+                    "image_upload": "shopify://shop_images/Fear-free_icon_2918147b-8fe9-4faf-89b8-b86e8ec018df.png",
+                    "width": 76,
+                    "link": "",
+                    "open_in_new_tab": false
+                  },
+                  "blocks": {}
+                },
+                "icon_4cLfqn": {
+                  "type": "icon",
+                  "name": "t:names.icon",
+                  "settings": {
+                    "icon": "arrow",
+                    "image_upload": "shopify://shop_images/Screen-free_icon_2841b8eb-97c7-48a8-a0cb-ed067001604f.png",
+                    "width": 76,
+                    "link": "",
+                    "open_in_new_tab": false
+                  },
+                  "blocks": {}
+                },
+                "icon_QDQ7LJ": {
+                  "type": "icon",
+                  "name": "t:names.icon",
+                  "settings": {
+                    "icon": "arrow",
+                    "image_upload": "shopify://shop_images/Fine_motors_skills_icon_c3b7a25c-4cba-4276-8291-790a069b6c1c.png",
+                    "width": 76,
+                    "link": "",
+                    "open_in_new_tab": false
+                  },
+                  "blocks": {}
+                },
+                "icon_Qj9yCq": {
+                  "type": "icon",
+                  "name": "t:names.icon",
+                  "settings": {
+                    "icon": "arrow",
+                    "image_upload": "shopify://shop_images/Creative_thinking_icon_9510e640-50ee-4447-9802-827a69e97db7.png",
+                    "width": 76,
+                    "link": "",
+                    "open_in_new_tab": false
+                  },
+                  "blocks": {}
+                },
+                "group_HFiFqc": {
+                  "type": "group",
+                  "name": "Icon 1",
+                  "disabled": true,
+                  "settings": {
+                    "c_class": "",
+                    "link": "",
+                    "open_in_new_tab": false,
+                    "content_direction": "column",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "align_baseline": false,
+                    "horizontal_alignment_flex_direction_column": "center",
+                    "vertical_alignment_flex_direction_column": "center",
+                    "gap": 0,
+                    "width": "custom",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "custom_height": 100,
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "background_media": "none",
+                    "video_position": "cover",
+                    "background_image_position": "cover",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "placeholder": "",
+                    "toggle_overlay": false,
+                    "overlay_color": "#00000026",
+                    "overlay_style": "solid",
+                    "gradient_direction": "to top",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "icon_acmz9B": {
+                      "type": "icon",
+                      "name": "t:names.icon",
+                      "settings": {
+                        "icon": "arrow",
+                        "image_upload": "shopify://shop_images/Fear-free_icon_2918147b-8fe9-4faf-89b8-b86e8ec018df.png",
+                        "width": 80,
+                        "link": "",
+                        "open_in_new_tab": false
+                      },
+                      "blocks": {}
+                    },
+                    "text_gEi3UY": {
+                      "type": "text",
+                      "disabled": true,
+                      "settings": {
+                        "text": "<h2>Promotes screen-free play</h2>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "center",
+                        "type_preset": "h6",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "var(--color-foreground)",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    },
+                    "text_yNyp7J": {
+                      "type": "text",
+                      "disabled": true,
+                      "settings": {
+                        "text": "<p><strong>Promotes screen-free play</strong></p>",
+                        "width": "100%",
+                        "max_width": "none",
+                        "alignment": "center",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "var(--color-foreground)",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "icon_acmz9B",
+                    "text_gEi3UY",
+                    "text_yNyp7J"
+                  ]
+                }
+              },
+              "block_order": [
+                "icon_VQErj7",
+                "icon_4cLfqn",
+                "icon_QDQ7LJ",
+                "icon_Qj9yCq",
+                "group_HFiFqc"
+              ]
+            }
+          },
+          "block_order": [
+            "group_nJcJTf"
+          ]
+        }
+      },
+      "block_order": [
+        "group_Bbhpbz"
+      ],
+      "custom_css": [
+        "@media (max-width: 768px) {.spacing-style.layout-panel-flex.layout-panel-flex--row.section-content-wrapper.mobile-column {flex-direction: column-reverse; }}"
+      ],
+      "name": "t:names.image_with_text",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "image",
+        "video_position": "cover",
+        "background_image": "shopify://shop_images/Gradient-1_0f522fb5-3efe-455e-85f2-f3d65207f5d3.jpg",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 20,
+        "padding-block-end": 20
+      }
+    },
+    "section_QVjaUD": {
+      "type": "section",
+      "blocks": {
+        "image_fDQL3Y": {
+          "type": "image",
+          "settings": {
+            "swipe_blocks": false,
+            "image": "shopify://shop_images/Story_02_6b2e32ef-f907-4419-adde-4495f9eea014.png",
+            "link": "",
+            "image_ratio": "square",
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 10,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "group_NjGEmi": {
+          "type": "group",
+          "settings": {
+            "c_class": "",
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_iwEcff": {
               "type": "text",
               "settings": {
                 "text": "<p><strong>1998-2006</strong></p>",
@@ -712,7 +1008,7 @@
               },
               "blocks": {}
             },
-            "text_YiA7Jw": {
+            "text_mKLYH6": {
               "type": "text",
               "name": "t:names.heading",
               "settings": {
@@ -738,7 +1034,7 @@
               },
               "blocks": {}
             },
-            "text_DJwBWW": {
+            "text_6WiMJA": {
               "type": "text",
               "settings": {
                 "text": "<p>That story stayed with me. The pink and blue gnomes became my favorite characters, my favorite tale.<br/><br/>Every time my mom drew them and told their adventures, I calmed down, forgot my fear of the dark, and fell asleep peacefully.<br/><br/>On nights when I couldn’t sleep, I carried their story forward, imagining new adventures of my own.</p>",
@@ -765,15 +1061,15 @@
             }
           },
           "block_order": [
-            "text_My6R3V",
-            "text_YiA7Jw",
-            "text_DJwBWW"
+            "text_iwEcff",
+            "text_mKLYH6",
+            "text_6WiMJA"
           ]
         }
       },
       "block_order": [
-        "image_RmdEnU",
-        "group_Bbhpbz"
+        "image_fDQL3Y",
+        "group_NjGEmi"
       ],
       "custom_css": [
         "@media (max-width: 768px) {.spacing-style.layout-panel-flex.layout-panel-flex--row.section-content-wrapper.mobile-column {flex-direction: column-reverse; }}"
@@ -1641,6 +1937,7 @@
     "main",
     "section_jDyM9T",
     "section_mEigkd",
+    "section_QVjaUD",
     "section_qTmqkx",
     "section_AARFTw",
     "hero_jy3hWR"
