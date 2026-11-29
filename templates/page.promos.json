@@ -1612,48 +1612,48 @@
           },
           "blocks": {}
         },
-        "group_gNHA7w": {
+        "group_anGa4B": {
           "type": "group",
           "settings": {
             "c_class": "",
             "link": "",
             "open_in_new_tab": false,
-            "content_direction": "row",
+            "content_direction": "column",
             "vertical_on_mobile": false,
             "horizontal_alignment": "flex-start",
             "vertical_alignment": "flex-start",
             "align_baseline": false,
             "horizontal_alignment_flex_direction_column": "flex-start",
             "vertical_alignment_flex_direction_column": "center",
-            "gap": 10,
+            "gap": 14,
             "width": "custom",
             "custom_width": 60,
-            "width_mobile": "fill",
+            "width_mobile": "fit-content",
             "custom_width_mobile": 100,
             "height": "fit",
             "custom_height": 100,
             "inherit_color_scheme": true,
             "color_scheme": "",
-            "background_media": "none",
+            "background_media": "image",
             "video_position": "cover",
-            "background_image": "shopify://shop_images/Gradient_6_4f261b37-b6e3-45f3-b003-88edd5c8fbb7.jpg",
+            "background_image": "shopify://shop_images/Gradient_9.jpg",
             "background_image_position": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
-            "border_radius": 0,
+            "border_radius": 14,
             "placeholder": "",
             "toggle_overlay": false,
             "overlay_color": "#00000026",
             "overlay_style": "solid",
             "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
+            "padding-block-start": 12,
+            "padding-block-end": 12,
+            "padding-inline-start": 12,
+            "padding-inline-end": 12
           },
           "blocks": {
-            "group_MaEptx": {
+            "group_AaCqaC": {
               "type": "group",
               "settings": {
                 "c_class": "",
@@ -1661,17 +1661,17 @@
                 "open_in_new_tab": false,
                 "content_direction": "column",
                 "vertical_on_mobile": true,
-                "horizontal_alignment": "flex-end",
+                "horizontal_alignment": "flex-start",
                 "vertical_alignment": "center",
                 "align_baseline": false,
                 "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
                 "gap": 0,
-                "width": "custom",
-                "custom_width": 8,
+                "width": "fill",
+                "custom_width": 100,
                 "width_mobile": "fill",
                 "custom_width_mobile": 100,
-                "height": "fill",
+                "height": "fit",
                 "custom_height": 100,
                 "inherit_color_scheme": true,
                 "color_scheme": "",
@@ -1694,106 +1694,95 @@
                 "padding-inline-end": 0
               },
               "blocks": {
-                "image_mN7G6n": {
-                  "type": "image",
-                  "name": "t:names.image",
+                "group_4Gaejd": {
+                  "type": "group",
+                  "name": "Stars",
                   "settings": {
-                    "swipe_blocks": false,
-                    "image": "shopify://shop_images/0869a2f9-6752-4336-851b-16fa88cd6377.webp",
+                    "c_class": "",
                     "link": "",
-                    "image_ratio": "square",
+                    "open_in_new_tab": false,
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "align_baseline": false,
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "center",
+                    "gap": 6,
                     "width": "fill",
-                    "custom_width": 8,
+                    "custom_width": 100,
                     "width_mobile": "fill",
-                    "custom_width_mobile": 8,
+                    "custom_width_mobile": 100,
                     "height": "fit",
+                    "custom_height": 100,
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "background_media": "none",
+                    "video_position": "cover",
+                    "background_image_position": "cover",
                     "border": "none",
                     "border_width": 1,
                     "border_opacity": 100,
-                    "border_radius": 100,
+                    "border_radius": 0,
+                    "placeholder": "",
+                    "toggle_overlay": false,
+                    "overlay_color": "#00000026",
+                    "overlay_style": "solid",
+                    "gradient_direction": "to top",
                     "padding-block-start": 0,
                     "padding-block-end": 0,
                     "padding-inline-start": 0,
                     "padding-inline-end": 0
                   },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "image_mN7G6n"
-              ]
-            },
-            "group_c7eNwn": {
-              "type": "group",
-              "settings": {
-                "c_class": "",
-                "link": "",
-                "open_in_new_tab": false,
-                "content_direction": "column",
-                "vertical_on_mobile": true,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 4,
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "image",
-                "video_position": "cover",
-                "background_image": "shopify://shop_images/Gradient_9.jpg",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 16,
-                "placeholder": "",
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "padding-block-start": 12,
-                "padding-block-end": 12,
-                "padding-inline-start": 12,
-                "padding-inline-end": 12
-              },
-              "blocks": {
-                "text_6Wh86T": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p><strong>Linda K.</strong></p>",
-                    "width": "100%",
-                    "max_width": "none",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
+                  "blocks": {
+                    "icon_Nc8wWe": {
+                      "type": "icon",
+                      "name": "t:names.icon",
+                      "settings": {
+                        "icon": "star",
+                        "image_upload": "shopify://shop_images/0869a2f9-6752-4336-851b-16fa88cd6377.webp",
+                        "width": 32,
+                        "link": "",
+                        "open_in_new_tab": false
+                      },
+                      "blocks": {}
+                    },
+                    "text_FzbPUR": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>LINDA K.</strong></p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "var(--color-foreground)",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
                   },
-                  "blocks": {}
+                  "block_order": [
+                    "icon_Nc8wWe",
+                    "text_FzbPUR"
+                  ]
                 },
-                "text_rag4Nm": {
+                "text_gYehan": {
                   "type": "text",
                   "settings": {
                     "text": "<p>These are great socks! They are comfortable to wear without any too-tight spots. They go on smoothly, not too difficult as some compression socks are but you still know they are compression socks. I like them better than others I've tried.</p>",
-                    "width": "100%",
+                    "width": "fit-content",
                     "max_width": "none",
                     "alignment": "left",
                     "type_preset": "rte",
@@ -1816,14 +1805,13 @@
                 }
               },
               "block_order": [
-                "text_6Wh86T",
-                "text_rag4Nm"
+                "group_4Gaejd",
+                "text_gYehan"
               ]
             }
           },
           "block_order": [
-            "group_MaEptx",
-            "group_c7eNwn"
+            "group_AaCqaC"
           ]
         }
       },
@@ -1832,7 +1820,7 @@
         "text_kx6phQ",
         "text_GVmA3L",
         "group_JRywAy",
-        "group_gNHA7w"
+        "group_anGa4B"
       ],
       "name": "t:names.icons_with_text",
       "settings": {
