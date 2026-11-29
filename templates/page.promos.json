@@ -542,7 +542,7 @@
               "type": "button",
               "name": "t:names.button",
               "settings": {
-                "label": "SHOP NOW & SAVE UP TO 45%",
+                "label": "SHOP NOW & SAVE BIG",
                 "link": "shopify://products/draw-with-light-set",
                 "open_in_new_tab": false,
                 "style_class": "button-secondary",
