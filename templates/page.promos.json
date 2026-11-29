@@ -3176,6 +3176,21 @@
             "group_CnKzWD",
             "group_qn7gF3"
           ]
+        },
+        "button_q8LT4i": {
+          "type": "button",
+          "name": "t:names.button",
+          "settings": {
+            "label": "SHOP NOW & SAVE BIG",
+            "link": "shopify://products/draw-with-light-set",
+            "open_in_new_tab": false,
+            "style_class": "button-secondary",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "custom",
+            "custom_width_mobile": 100
+          },
+          "blocks": {}
         }
       },
       "block_order": [
@@ -3187,7 +3202,8 @@
         "group_btzjHt",
         "group_YbVBTC",
         "group_pdfbpX",
-        "group_FGHAHL"
+        "group_FGHAHL",
+        "button_q8LT4i"
       ],
       "name": "t:names.icons_with_text",
       "settings": {
