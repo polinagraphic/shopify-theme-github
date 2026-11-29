@@ -608,7 +608,7 @@
         "color_scheme": "scheme-5",
         "background_media": "image",
         "video_position": "cover",
-        "background_image": "shopify://shop_images/Gradient_8.jpg",
+        "background_image": "shopify://shop_images/Frame_1948755852.jpg",
         "background_image_position": "cover",
         "border": "none",
         "border_width": 1,
@@ -1522,7 +1522,7 @@
         "text_m4TQ6h": {
           "type": "text",
           "settings": {
-            "text": "<p>copy</p>",
+            "text": "<p>Loved by kids. Approved by parents.</p>",
             "width": "100%",
             "max_width": "none",
             "alignment": "center",
@@ -3644,7 +3644,7 @@
           "type": "image",
           "settings": {
             "swipe_blocks": false,
-            "image": "shopify://shop_images/Product_Image_Promo.jpg",
+            "image": "shopify://shop_images/Product_Image_Promo_aa4094a4-7114-47ab-8c52-6874f033cecf.jpg",
             "link": "",
             "image_ratio": "square",
             "width": "fill",
@@ -3684,7 +3684,7 @@
         "color_scheme": "scheme-5",
         "background_media": "image",
         "video_position": "cover",
-        "background_image": "shopify://shop_images/Gradient_8.jpg",
+        "background_image": "shopify://shop_images/Frame_1948755852.jpg",
         "background_image_position": "cover",
         "border": "none",
         "border_width": 1,
