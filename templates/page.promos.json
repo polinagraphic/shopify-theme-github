@@ -835,6 +835,7 @@
         },
         "text_JXjHcB": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<p>From screen-free entertainment to essential childhood development, discover how a little glow can make a big difference.</p><p></p>",
             "width": "fit-content",
