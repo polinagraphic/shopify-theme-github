@@ -199,7 +199,7 @@
                 "text_TaRDgw": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>&nbsp; &nbsp; LOVED BY KIDS & PARENTS</p>",
+                    "text": "<p>95% OF PARENTS RECOMMEND IT</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
@@ -235,7 +235,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h2>SAVE UP TO 45% + FREE gifts</h2>",
+                "text": "<h2>CHRISTMAS SALE: UP TO 45% OFF</h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -260,7 +260,7 @@
             "text_rTwKYC": {
               "type": "text",
               "settings": {
-                "text": "<p>Give the gift of magic this Christmas. Turn off the lights and watch their imagination glow with a reusable, screen-free drawing experience for kids ages 3+.</p>",
+                "text": "<p>Give the gift of creativity and make Christmas a little more magical. Turn screen time into glowing playtime with Glow Heroes.</p>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
