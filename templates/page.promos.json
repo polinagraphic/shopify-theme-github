@@ -1014,11 +1014,11 @@
               "name": "t:names.image",
               "settings": {
                 "swipe_blocks": false,
-                "image": "shopify://shop_images/01_Creativity.png",
+                "image": "shopify://shop_images/01_Creativity_d63a2b5c-d2bd-4c48-8333-495dbe8869a5.png",
                 "link": "",
                 "image_ratio": "adapt",
                 "width": "custom",
-                "custom_width": 40,
+                "custom_width": 60,
                 "width_mobile": "custom",
                 "custom_width_mobile": 80,
                 "height": "fit",
@@ -1221,6 +1221,7 @@
           "blocks": {
             "text_ii3AkA": {
               "type": "text",
+              "disabled": true,
               "settings": {
                 "text": "<p><strong>02 / LEARNING THROUGH PLAY</strong></p>",
                 "width": "fit-content",
@@ -1237,6 +1238,30 @@
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "image_Rydagd": {
+              "type": "image",
+              "name": "t:names.image",
+              "settings": {
+                "swipe_blocks": false,
+                "image": "shopify://shop_images/02_Learning.png",
+                "link": "",
+                "image_ratio": "adapt",
+                "width": "custom",
+                "custom_width": 60,
+                "width_mobile": "custom",
+                "custom_width_mobile": 80,
+                "height": "fit",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -1298,6 +1323,7 @@
           },
           "block_order": [
             "text_ii3AkA",
+            "image_Rydagd",
             "text_LTzE4g",
             "text_KgcKxr"
           ]
@@ -1405,6 +1431,7 @@
           "blocks": {
             "text_AeGPzH": {
               "type": "text",
+              "disabled": true,
               "settings": {
                 "text": "<p><strong>03 / MAGICAL BEDTIME</strong></p>",
                 "width": "fit-content",
@@ -1421,6 +1448,30 @@
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "image_cjQ3rV": {
+              "type": "image",
+              "name": "t:names.image",
+              "settings": {
+                "swipe_blocks": false,
+                "image": "shopify://shop_images/03_Bedtime.png",
+                "link": "",
+                "image_ratio": "adapt",
+                "width": "custom",
+                "custom_width": 60,
+                "width_mobile": "custom",
+                "custom_width_mobile": 80,
+                "height": "fit",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -1482,6 +1533,7 @@
           },
           "block_order": [
             "text_AeGPzH",
+            "image_cjQ3rV",
             "text_dgMDih",
             "text_DHA4f4"
           ]
