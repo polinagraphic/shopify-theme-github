@@ -1509,7 +1509,7 @@
               "type": "text",
               "settings": {
                 "text": "<p>Who says darkness has to be scary? Glow Heroes transforms lights-out into a magical adventure, encouraging positive associations with darkness and making bedtime routines something kids can look forward to.</p>",
-                "width": "fit-content",
+                "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
                 "type_preset": "rte",
