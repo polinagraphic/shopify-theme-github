@@ -1065,7 +1065,7 @@
               "settings": {
                 "text": "<h2>LESS SCREEN TIME. MORE IMAGINATION.</h2>",
                 "width": "fit-content",
-                "max_width": "normal",
+                "max_width": "none",
                 "alignment": "left",
                 "type_preset": "h3",
                 "font": "var(--font-body--family)",
