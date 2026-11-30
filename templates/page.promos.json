@@ -1089,8 +1089,8 @@
               "type": "text",
               "settings": {
                 "text": "<p>Give kids an exciting alternative to phones and tablets. With our Magic Pen and reusable glow-in-the-dark drawing board, every stroke becomes a glowing creation. No messy markers, wasted paper, or limits to their imagination.</p>",
-                "width": "fit-content",
-                "max_width": "normal",
+                "width": "100%",
+                "max_width": "none",
                 "alignment": "left",
                 "type_preset": "rte",
                 "font": "var(--font-body--family)",
@@ -1299,8 +1299,8 @@
               "type": "text",
               "settings": {
                 "text": "<p>Every drawing is an opportunity to grow. From tracing shapes to creating their own masterpieces, Glow Heroes encourages fine motor skills, hand-eye coordination, focus, and creative thinking through hands-on play.</p>",
-                "width": "fit-content",
-                "max_width": "normal",
+                "width": "100%",
+                "max_width": "none",
                 "alignment": "left",
                 "type_preset": "rte",
                 "font": "var(--font-body--family)",
@@ -1510,7 +1510,7 @@
               "settings": {
                 "text": "<p>Who says darkness has to be scary? Glow Heroes transforms lights-out into a magical adventure, encouraging positive associations with darkness and making bedtime routines something kids can look forward to.</p>",
                 "width": "100%",
-                "max_width": "normal",
+                "max_width": "none",
                 "alignment": "left",
                 "type_preset": "rte",
                 "font": "var(--font-body--family)",
