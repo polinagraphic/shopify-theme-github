@@ -900,30 +900,76 @@
     "section_fnz6Wx": {
       "type": "section",
       "blocks": {
-        "image_CaBmKV": {
-          "type": "image",
+        "group_pji98h": {
+          "type": "group",
+          "name": "Image",
           "settings": {
-            "swipe_blocks": false,
-            "image": "shopify://shop_images/418695B8-5D5C-4E2D-AC9E-17F928F3EBF6-ezgif.com-optimize.gif",
+            "c_class": "",
             "link": "",
-            "image_ratio": "square",
-            "width": "fill",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "custom",
             "custom_width": 100,
             "width_mobile": "fill",
             "custom_width_mobile": 100,
             "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
-            "border_radius": 10,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
             "padding-inline-end": 0
           },
-          "blocks": {}
+          "blocks": {
+            "image_aPNb76": {
+              "type": "image",
+              "settings": {
+                "swipe_blocks": false,
+                "image": "shopify://shop_images/418695B8-5D5C-4E2D-AC9E-17F928F3EBF6-ezgif.com-optimize.gif",
+                "link": "",
+                "image_ratio": "square",
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 10,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_aPNb76"
+          ]
         },
-        "group_pji98h": {
+        "group_bpeFGT": {
           "type": "group",
           "settings": {
             "c_class": "",
@@ -963,8 +1009,33 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "text_kqcdp8": {
+            "image_zhFceD": {
+              "type": "image",
+              "name": "t:names.image",
+              "settings": {
+                "swipe_blocks": false,
+                "image": "shopify://shop_images/01_Creativity.png",
+                "link": "",
+                "image_ratio": "adapt",
+                "width": "custom",
+                "custom_width": 40,
+                "width_mobile": "custom",
+                "custom_width_mobile": 80,
+                "height": "fit",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_hWpzVw": {
               "type": "text",
+              "disabled": true,
               "settings": {
                 "text": "<p><strong>01 / SCREEN-FREE CREATIVITY</strong></p>",
                 "width": "fit-content",
@@ -988,7 +1059,7 @@
               },
               "blocks": {}
             },
-            "text_QgnxqC": {
+            "text_paxxBk": {
               "type": "text",
               "name": "t:names.heading",
               "settings": {
@@ -1014,7 +1085,7 @@
               },
               "blocks": {}
             },
-            "text_TmN4M3": {
+            "text_AnYjpU": {
               "type": "text",
               "settings": {
                 "text": "<p>Give kids an exciting alternative to phones and tablets. With our Magic Pen and reusable glow-in-the-dark drawing board, every stroke becomes a glowing creation. No messy markers, wasted paper, or limits to their imagination.</p>",
@@ -1041,15 +1112,16 @@
             }
           },
           "block_order": [
-            "text_kqcdp8",
-            "text_QgnxqC",
-            "text_TmN4M3"
+            "image_zhFceD",
+            "text_hWpzVw",
+            "text_paxxBk",
+            "text_AnYjpU"
           ]
         }
       },
       "block_order": [
-        "image_CaBmKV",
-        "group_pji98h"
+        "group_pji98h",
+        "group_bpeFGT"
       ],
       "name": "t:names.image_with_text",
       "settings": {
