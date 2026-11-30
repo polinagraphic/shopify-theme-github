@@ -3263,7 +3263,7 @@
                   "name": "t:names.icon",
                   "settings": {
                     "icon": "check_box",
-                    "image_upload": "shopify://shop_images/Checkmark.png",
+                    "image_upload": "shopify://shop_images/truck-icon.svg",
                     "width": 18,
                     "link": "",
                     "open_in_new_tab": false
@@ -3274,7 +3274,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p><strong>FREE U.S. SHIPPING ON ALL ORDERS</strong></p>",
+                    "text": "<p><strong>FAST FREE SHIPPING</strong></p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
@@ -3354,6 +3354,29 @@
     "section_aK8Cg6": {
       "type": "section",
       "blocks": {
+        "image_W8KeTQ": {
+          "type": "image",
+          "settings": {
+            "swipe_blocks": false,
+            "image": "shopify://shop_images/Group_1948755886.png",
+            "link": "",
+            "image_ratio": "square",
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 10,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
         "group_7DmXfq": {
           "type": "group",
           "settings": {
@@ -3598,34 +3621,11 @@
             "button_kpfrAF",
             "group_WXYt4p"
           ]
-        },
-        "image_W8KeTQ": {
-          "type": "image",
-          "settings": {
-            "swipe_blocks": false,
-            "image": "shopify://shop_images/Product_Image_Promo_aa4094a4-7114-47ab-8c52-6874f033cecf.jpg",
-            "link": "",
-            "image_ratio": "square",
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 10,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
         }
       },
       "block_order": [
-        "group_7DmXfq",
-        "image_W8KeTQ"
+        "image_W8KeTQ",
+        "group_7DmXfq"
       ],
       "name": "t:names.image_with_text",
       "settings": {
