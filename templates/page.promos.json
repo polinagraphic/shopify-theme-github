@@ -1916,7 +1916,7 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>My daughter is 5 and absolutely loves this thing. She takes it under her blanket and draws little pictures before bed. I wasn't sure how much she would actually use it but it's been almost two weeks and she's still playing with it.</p><p></p>",
-                    "width": "fit-content",
+                    "width": "100%",
                     "max_width": "none",
                     "alignment": "left",
                     "type_preset": "rte",
