@@ -2229,7 +2229,7 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Bought this for my grandson's birthday. Such a clever little toy! Even the adults wanted to try it. Will be ordering another one for Christmas.</p><p></p>",
-                    "width": "fit-content",
+                    "width": "100%",
                     "max_width": "none",
                     "alignment": "left",
                     "type_preset": "rte",
@@ -2542,7 +2542,7 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Definitely recommend getting the 2 pack if you have more than one kid. My boys are 4 and 7 and they both enjoy it. They make up little games and try to guess what the other one is drawing. The extra pens are a nice bonus too.</p>",
-                    "width": "fit-content",
+                    "width": "100%",
                     "max_width": "none",
                     "alignment": "left",
                     "type_preset": "rte",
@@ -2855,7 +2855,7 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Really cool concept and easy to use. The board is lightweight but feels sturdy. Love that the pictures fade on their own so there's nothing to clean up.</p>",
-                    "width": "fit-content",
+                    "width": "100%",
                     "max_width": "none",
                     "alignment": "left",
                     "type_preset": "rte",
@@ -3168,7 +3168,7 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>My little one usually asks for cartoons before bed so I wanted to try something different. We turn the lights off and draw together now. It's become such a sweet little activity for us. Wish I had found this sooner!</p>",
-                    "width": "fit-content",
+                    "width": "100%",
                     "max_width": "none",
                     "alignment": "left",
                     "type_preset": "rte",
