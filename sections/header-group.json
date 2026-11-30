@@ -30,7 +30,7 @@
         "announcement_tDAKd3": {
           "type": "_announcement",
           "settings": {
-            "text": "<strong>EXTRA 15% OFF</strong> with code <strong>GLOWFRIDAY</strong>",
+            "text": "<strong>EXTRA 15% OFF</strong> with code <strong>CYBERMONDAY</strong>",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
