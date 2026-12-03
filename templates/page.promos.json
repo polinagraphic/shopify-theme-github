@@ -522,7 +522,7 @@
               "name": "t:names.video",
               "settings": {
                 "source": "uploaded",
-                "video": "shopify://files/videos/copy_35C48B97-DB58-48DA-BEE7-E3C31B2DD5EE.MOV",
+                "video": "shopify://files/videos/Add matching subtitles.mp4",
                 "video_url": "",
                 "video_autoplay": true,
                 "video_loop": true,
