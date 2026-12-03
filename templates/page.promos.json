@@ -1581,7 +1581,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<h3>Customer Reviews</h3>",
+            "text": "<h3>Loved by kids. Approved by parents.</h3>",
             "width": "fit-content",
             "max_width": "narrow",
             "alignment": "left",
@@ -1605,6 +1605,7 @@
         },
         "text_m4TQ6h": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<p>Loved by kids. Approved by parents.</p>",
             "width": "100%",
