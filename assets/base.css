@@ -4666,3 +4666,10 @@ span.cart-drawer__heading.h3{
     justify-content: center;
     gap: 10px;
 }
+
+
+
+/* Button format css */
+body a.size-style.my_custom_class.for_buttons.button-secondary {
+    text-transform: {{ settings.button_text_transform }} !important;
+}
