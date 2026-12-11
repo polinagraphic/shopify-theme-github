@@ -4669,7 +4669,3 @@ span.cart-drawer__heading.h3{
 
 
 
-/* Button format css */
-body a.size-style.my_custom_class.for_buttons.button-secondary {
-    text-transform: {{ settings.button_text_transform }} !important;
-}
