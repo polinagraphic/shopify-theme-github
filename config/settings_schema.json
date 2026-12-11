@@ -324,6 +324,30 @@
     "name": "t:names.typography",
     "settings": [
       {
+  "type": "select",
+  "id": "button_text_transform",
+  "label": "Button Text Format",
+  "options": [
+    {
+      "value": "none",
+      "label": "Default"
+    },
+    {
+      "value": "uppercase",
+      "label": "Uppercase"
+    },
+    {
+      "value": "lowercase",
+      "label": "Lowercase"
+    },
+    {
+      "value": "capitalize",
+      "label": "Capitalize"
+    }
+  ],
+  "default": "uppercase"
+},
+      {
         "type": "header",
         "content": "t:content.fonts"
       },
