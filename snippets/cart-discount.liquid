@@ -37,8 +37,8 @@
       </summary> {% endcomment %}
 
       <div class="details-content">
-        {% if cart.items_subtotal_price <= free_shipping_threshold %}
-        {% comment %} {% if cart.items_subtotal_price <= 2500 %} {% endcomment %}
+        {% comment %} {% if cart.items_subtotal_price <= free_shipping_threshold %} {% endcomment %}
+        {% if cart.items_subtotal_price <= 2500 %}
         <div class="cart-discount__content">
           <form
             on:submit="/applyDiscount"
@@ -67,8 +67,8 @@
           </form>
         </div>
         {% endif %}
-{% assign free_shipping_threshold = settings.free_shipping_threshold | default: 25 | times: 100 %}
-        {% comment %} {% assign free_shipping_threshold = 2500 %} {% endcomment %}
+{% comment %} {% assign free_shipping_threshold = settings.free_shipping_threshold | default: 25 | times: 100 %} {% endcomment %}
+        {% assign free_shipping_threshold = 2500 %}
         {% assign remaining_amount = free_shipping_threshold | minus: cart.items_subtotal_price %}
 
         <div class="free-shipping-bar">
