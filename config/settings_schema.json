@@ -1835,13 +1835,13 @@
         "info": "t:info.checkout_buttons",
         "default": true
       },
-      {
-  "type": "number",
-  "id": "free_shipping_threshold",
-  "label": "Free Shipping Goal ($)",
-  "default": 25,
-  "info": "Set the minimum cart amount required for free shipping."
-},
+//       {
+//   "type": "number",
+//   "id": "free_shipping_threshold",
+//   "label": "Free Shipping Goal ($)",
+//   "default": 25,
+//   "info": "Set the minimum cart amount required for free shipping."
+// },
       {
         "type": "header",
         "content": "t:content.product_media"
