@@ -68,7 +68,7 @@
     "show_add_discount_code": true,
     "show_installments": false,
     "show_accelerated_checkout_buttons": false,
-    "free_shipping_threshold": 25,
+    "free_shipping_threshold": 20,
     "drawer_color_scheme": "scheme-1",
     "drawer_drop_shadow": true,
     "icon_stroke": "default",
